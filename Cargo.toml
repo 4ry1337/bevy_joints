@@ -1,0 +1,41 @@
+[package]
+name = "bevy_joints"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = { version = "0.18", default-features = false, features = [
+  "3d",
+  "jpeg",
+  "webgpu",
+  "http",
+  "https",
+  "serialize",
+  "bevy_dev_tools",
+  "free_camera"
+] }
+bevy_egui = "0.39"
+bevy-inspector-egui = "0.36"
+bevy_infinite_grid = "0.18"
+log = { version = "*", features = ["max_level_debug", "release_max_level_warn"] }
+serde = "1"
+serde_json = "1"
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+incremental = false
+debug = false
+
+[profile.wasm-release]
+inherits = "release"
+opt-level = "s"
+strip = "debuginfo"

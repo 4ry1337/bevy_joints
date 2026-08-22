@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.2",
+  "machine_id": "UNIDACHS_750",
+  "source_collection": "UNIDACHS_750_v1.003",
+  "source_blend": "Unidachs_732_.blend",
+  "authoring_tool": "Blender 5.2.0 LTS",
+  "glb": {
+    "file": "UNIDACHS_750.glb",
+    "sha256": "dbd285fb67b4d7583a1831938df89ef9ab21d297311612c0f1786dcbd11711f7",
+    "bytes": 12223544,
+    "generated_utc": "2026-07-30T06:01:42Z"
+  },
+  "coordinate_system": "gltf_y_up",
+  "units": {
+    "length": "m",
+    "angle": "deg",
+    "quaternion_order": "xyzw"
+  },
+  "conventions": {
+    "revolute": "transform.rotation = rest_rotation_gltf * Quat::from_axis_angle(axis_local_gltf, (value_deg - rest_value_deg).to_radians())",
+    "prismatic": "transform.translation = rest_translation_gltf + axis_parent_gltf * (value_m - rest_value_m)",
+    "continuous": "если continuous=true, значение нормализуется в диапазон limits, а не отсекается по нему",
+    "warning": "Поворот только постумножением. Абсолютное присваивание сотрёт rest-позу."
+  },
+  "root": {
+    "node": "UNIDACHS_750_v1",
+    "translation_gltf": [
+      -23.175661087036133,
+      4.425585746765137,
+      4.38653039932251
+    ]
+  },
+  "joints": {
+    "UNI750_shassi": {
+      "rest_translation_gltf": [
+        -0.5227603912353516,
+        -2.675325632095337,
+        -1.3555750846862793
+      ],
+      "rest_rotation_gltf_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "extras": {
+        "joint": "root",
+        "note": "ход по грунту + рыскание"
+      }
+    },
+    "UNI750_corpus": {
+      "rest_translation_gltf": [
+        0,
+        1.2200000286102295,
+        0
+      ],
+      "rest_rotation_gltf_xyzw": [
+        0,
+        0.17123284935951233,
+        0,
+        0.985230565071106
+      ],
+      "extras": {
+        "joint": "revolute",
+        "axis": "Z",
+        "limits_deg": [
+          -180.0,
+          180.0
+        ],
+        "note": "ОПУ 360°",
+        "rest_translation_gltf": [
+          0.0,
+          1.22,
+          0.0
+        ],
+        "rest_rotation_gltf_xyzw": [
+          0.0,
+          0.171233,
+          0.0,
+          0.985231
+        ],
+        "axis_local_gltf": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "rest_value_deg": 19.719,
+        "continuous": true
+      }
+    },
+    "UNI750_boom": {
+      "rest_translation_gltf": [
+        0.07000035047531128,
+        1.0799996852874756,
+        -0.5399997234344482
+      ],
+      "rest_rotation_gltf_xyzw": [
+        0.12920360267162323,
+        0,
+        0,
+        0.9916180968284607
+      ],
+      "extras": {
+        "joint": "revolute",
+        "axis": "X",
+        "limits_deg": [
+          -20.5,
+          45.281
+        ],
+        "note": "подъём стрелы от горизонтали; rest +24.5°",
+        "rest_pitch_deg": 24.5,
+        "rest_translation_gltf": [
+          0.07,
+          1.08,
+          -0.54
+        ],
+        "rest_rotation_gltf_xyzw": [
+          0.129204,
+          0.0,
+          0.0,
+          0.991618
+        ],
+        "axis_local_gltf": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "rest_value_deg": 14.8471,
+        "delta_deg": [
+          -35.3471,
+          30.4338
+        ],
+        "continuous": false
+      }
+    },
+    "UNI750_tele": {
+      "rest_translation_gltf": [
+        0.050000786781311035,
+        1.4769260883331299,
+        3.1662721633911133
+      ],
+      "rest_rotation_gltf_xyzw": [
+        0,
+        -0.9772032499313354,
+        0.21230630576610565,
+        6.071705627164192e-08
+      ],
+      "extras": {
+        "joint": "prismatic",
+        "axis": "local_Y_along_boom",
+        "limits_m": [
+          -2.5,
+          0.3
+        ],
+        "note": "шток телескопа; rest почти выдвинут",
+        "rest_translation_gltf": [
+          0.050001,
+          1.476926,
+          3.166272
+        ],
+        "rest_rotation_gltf_xyzw": [
+          0.0,
+          -0.977203,
+          0.212306,
+          0.0
+        ],
+        "axis_parent_gltf": [
+          0.0,
+          0.414933,
+          0.909852
+        ],
+        "rest_value_m": -2.3451,
+        "delta_m": [
+          -0.1549,
+          2.6451
+        ],
+        "continuous": false
+      }
+    },
+    "UNI750_breaker": {
+      "rest_translation_gltf": [
+        0.10814851522445679,
+        -1.04622220993042,
+        -4.4424943923950195
+      ],
+      "rest_rotation_gltf_xyzw": [
+        0,
+        0.9978678226470947,
+        -0.06526760756969452,
+        5.8410758896343395e-08
+      ],
+      "extras": {
+        "joint": "revolute",
+        "axis": "X",
+        "limits_deg": [
+          -65.0,
+          65.0
+        ],
+        "note": "наклон молота 130°; пика не отделена в меше",
+        "rest_translation_gltf": [
+          0.108149,
+          -1.046222,
+          -4.442494
+        ],
+        "rest_rotation_gltf_xyzw": [
+          0.0,
+          0.997868,
+          -0.065268,
+          0.0
+        ],
+        "axis_local_gltf": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "rest_value_deg": -17.0306,
+        "delta_deg": [
+          -47.9694,
+          82.0306
+        ],
+        "continuous": false
+      }
+    },
+    "UNI750_cab": {
+      "rest_translation_gltf": [
+        1.9300004243850708,
+        -0.020000219345092773,
+        1.4100005626678467
+      ],
+      "rest_rotation_gltf_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "extras": {
+        "joint": "revolute",
+        "axis": "X",
+        "limits_deg": [
+          -30.0,
+          30.0
+        ],
+        "note": "подъём кабины (rest наклон 9°)",
+        "rest_translation_gltf": [
+          1.93,
+          -0.02,
+          1.410001
+        ],
+        "rest_rotation_gltf_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "axis_local_gltf": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "rest_value_deg": 0.0,
+        "delta_deg": [
+          -30.0,
+          30.0
+        ],
+        "continuous": false
+      }
+    },
+    "UNI750_cyl_boom": {
+      "rest_translation_gltf": [
+        -0.9699997901916504,
+        0.17999982833862305,
+        1.010000228881836
+      ],
+      "rest_rotation_gltf_xyzw": [
+        0.31231924891471863,
+        0,
+        -0.2747015953063965,
+        0.9093930721282959
+      ],
+      "extras": {
+        "joint": "follower",
+        "note": "Damped Track на стрелу"
+      }
+    }
+  },
+  "anchors": {
+    "CTRL750_IK_target": {
+      "rest_translation_gltf": [
+        2.4962329864501953,
+        3.145225763320923,
+        6.579131126403809
+      ],
+      "rest_rotation_gltf_xyzw": [
+        -0.17100131511688232,
+        -0.0016530833672732115,
+        0.07390861958265305,
+        0.9824934601783752
+      ],
+      "extras": {}
+    },
+    "CTRL750_tool_ring": {
+      "rest_translation_gltf": [
+        -0.009996538981795311,
+        -0.4702252149581909,
+        -4.115929126739502
+      ],
+      "rest_rotation_gltf_xyzw": [
+        0,
+        0.9978678226470947,
+        -0.06526762247085571,
+        5.841075179091604e-08
+      ],
+      "extras": {}
+    },
+    "CTRL750_work_floor": {
+      "rest_translation_gltf": [
+        0,
+        0,
+        3.4600000381469727
+      ],
+      "rest_rotation_gltf_xyzw": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "extras": {}
+    },
+    "UNI750_cyl_target": {
+      "rest_translation_gltf": [
+        -0.02929055690765381,
+        1.100487232208252,
+        2.5006120204925537
+      ],
+      "rest_rotation_gltf_xyzw": [
+        -9.735525964060798e-05,
+        -0.0074706533923745155,
+        0,
+        0.9999721050262451
+      ],
+      "extras": {}
+    }
+  },
+  "runtime_budget": {
+    "draw_calls": 12,
+    "triangles": 16865,
+    "nodes": 12,
+    "mesh_nodes": 7,
+    "empty_nodes": 5,
+    "meshes": 7,
+    "materials": 7,
+    "images": 5,
+    "animations": 0,
+    "skins": 0,
+    "glb_mb": 11.66
+  }
+}
